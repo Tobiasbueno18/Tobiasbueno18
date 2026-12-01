@@ -135,3 +135,14 @@ Desenvolvimento de APIs, sistemas CRUD, aplicações Web e projetos de banco de 
 **⭐ Obrigado por visitar meu perfil!**
 
 </div>
+&#x20;\<div align="center">
+
+<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123456,100:2563EB&height=200&section=header&text=TOBIAS%20BUENO&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:123456,100:2563EB\&height=200\&section=header\&text=TOBIAS%20BUENO\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=DEVELOPER%20IN%20PROGRESS\&descAlignY=60\&descSize=16)" >
+
+<br>
+
+<div align="center">
+
+### ` Inicializando desenvolvedor...`
+
+</div>
