@@ -2,8 +2,30 @@
 
 # 👋 Olá, eu sou Tobias Bueno
 
-### 💻 Desenvolvedor em formação
-`JavaScript` • `Node.js` • `Back-end` • `Banco de Dados`
+<div align="center">
+
+<a href="https://github.com/SEU_USUARIO">
+<img src="https://img.shields.io/badge/GitHub-Tobias%20Bueno-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br><br>
+
+*Building skills. Building projects. Building my future. 🚀*
+
+**⭐ Obrigado por visitar meu perfil!**
+
+</div>
+&#x20;<div align="center">
+
+<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123456,100:2563EB&height=200&section=header&text=TOBIAS%20BUENO&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:123456,100:2563EB\&height=200\&section=header\&text=TOBIAS%20BUENO\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=DEVELOPER%20IN%20PROGRESS\&descAlignY=60\&descSize=16)" >
+
+<br>
+
+<div align="center">
+
+### ` Inicializando desenvolvedor...`
+
+</div>
 
 ---
 
@@ -23,33 +45,6 @@
 
 ---
 
-## 📫 Contato
-
-<div align="center">
-
-<a href="https://github.com/SEU_USUARIO">
-<img src="https://img.shields.io/badge/GitHub-Tobias%20Bueno-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br><br>
-
-*Building skills. Building projects. Building my future. 🚀*
-
-**⭐ Obrigado por visitar meu perfil!**
-
-</div>
-&#x20;\<div align="center">
-
-<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123456,100:2563EB&height=200&section=header&text=TOBIAS%20BUENO&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:123456,100:2563EB\&height=200\&section=header\&text=TOBIAS%20BUENO\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=DEVELOPER%20IN%20PROGRESS\&descAlignY=60\&descSize=16)" >
-
-<br>
-
-<div align="center">
-
-### ` Inicializando desenvolvedor...`
-
-</div>
----
 
 ## 🚀 Projetos em desenvolvimento
 
